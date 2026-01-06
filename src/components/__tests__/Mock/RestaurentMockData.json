@@ -1,0 +1,71 @@
+{
+  "@type": "type.googleapis.com/swiggy.presentation.food.v2.Restaurant",
+  "info": {
+    "id": "89396",
+    "name": "Dessi Cuppa",
+    "cloudinaryImageId": "ceqvw1dm3lhpnxgddtec",
+    "locality": "NH Byepass Road",
+    "areaName": "Kazhakkoottam",
+    "costForTwo": "₹200 for two",
+    "cuisines": ["Desserts", "Burgers", "Ice Cream"],
+    "avgRating": 4.5,
+    "parentId": "604596",
+    "avgRatingString": "4.5",
+    "totalRatingsString": "20K+",
+    "sla": {
+      "deliveryTime": 32,
+      "lastMileTravel": 3.5,
+      "serviceability": "SERVICEABLE",
+      "slaString": "30-35 mins",
+      "lastMileTravelString": "3.5 km",
+      "iconType": "ICON_TYPE_EMPTY"
+    },
+    "availability": {
+      "nextCloseTime": "2026-01-06 01:45:00",
+      "opened": true
+    },
+    "badges": {},
+    "isOpen": true,
+    "aggregatedDiscountInfoV2": {},
+    "type": "F",
+    "badgesV2": {
+      "entityBadges": {
+        "imageBased": {},
+        "textBased": {},
+        "textExtendedBadges": {}
+      }
+    },
+    "orderabilityCommunication": {
+      "title": {},
+      "subTitle": {},
+      "message": {},
+      "customIcon": {}
+    },
+    "differentiatedUi": {
+      "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+      "differentiatedUiMediaDetails": {
+        "mediaType": "ADS_MEDIA_ENUM_IMAGE",
+        "lottie": {},
+        "video": {}
+      }
+    },
+    "reviewsSummary": {},
+    "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+    "restaurantOfferPresentationInfo": {},
+    "externalRatings": {
+      "aggregatedRating": {
+        "rating": "--"
+      }
+    },
+    "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY"
+  },
+  "analytics": {
+    "context": "seo-data-5ae65970-0a89-4e53-bfd0-79868b68ec84"
+  },
+  "cta": {
+    "link": "https://www.swiggy.com/city/thiruvananthapuram/dessi-cuppa-nh-byepass-road-kazhakkoottam-rest89396",
+    "text": "RESTAURANT_MENU",
+    "type": "WEBLINK"
+  },
+  "widgetId": "collectionV5RestaurantListWidget_SimRestoRelevance_food_seo"
+}
